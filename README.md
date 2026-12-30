@@ -91,3 +91,7 @@ pip install streamlit pandas plotly python-dotenv openai
    ```bash
    python src/tests.py
    ```
+<img width="1917" height="966" alt="Captura de tela 2026-12-30 004551" src="https://github.com/user-attachments/assets/03f2f807-d11b-4566-8990-5dfa26e3a061" />
+
+<img width="580" height="846" alt="Captura de tela 2026-12-30 161811" src="https://github.com/user-attachments/assets/bcd08de4-2f11-43ef-874b-cdd25ed2afc8" />
+
