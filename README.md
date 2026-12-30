@@ -1,6 +1,6 @@
 # DataPilot - Oton (`santanderdio08`)
 
-Melhoria escolhida: Read.ME do Projeto final.
+Melhoria escolhida: README do Projeto final.
 
 Dashboard interativo, atividade final do Bootcamp Dados com Python & IA, "SantanderDIO 08" por ser o oitavo módulo e último do bootcamp, um assistente de IA integrado via OpenRouter, construído com **Python**, **Streamlit**, **Pandas** e **Plotly**.
 
